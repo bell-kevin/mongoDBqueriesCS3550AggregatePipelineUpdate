@@ -1,6 +1,18 @@
 <a name="readme-top"></a>
 
-# 
+# LA - Unit Aggregate Pipeline and Update
+
+
+    Finish the "Aggregation Pipeline Introduction", "Aggregation First Query", and "Aggregate queries" videos and submit the queries mentioned in the videos. First, perform the queries in compass. Then build the queries in the command line. Just submit the queries that you performed in the command line. 
+    Finish the "Aggregation pipeline and update" video and submit the queries mentioned in the videos. First, perform the queries in compass. Then build the queries in the command line. Just submit the queries that you performed in the command line. 
+
+ 
+
+Submission:
+
+    first_last_LA_aggr_queries.txt, demonstrating the aggregate queries. 
+    first_last_LA_update_queries.txt demonstrating the update queries. 
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
